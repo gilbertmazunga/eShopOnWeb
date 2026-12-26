@@ -1,8 +1,8 @@
-﻿.esh-orders {
+.esh-orders {
   min-height: 80vh;
   overflow-x: hidden; }
   .esh-orders-header {
-    background-color: #00A69C;
+    background-color: #142D4E;
     height: 4rem; }
   .esh-orders-back {
     color: rgba(255, 255, 255, 0.4);
@@ -41,11 +41,11 @@
     opacity: 1;
     pointer-events: all; }
   .esh-orders-link {
-    color: #83D01B;
+    color: #142D4E;
     text-decoration: none;
     transition: color 0.35s; }
     .esh-orders-link:hover {
-      color: #75b918;
+      color: #0A1625;
       transition: color 0.35s; }
   .esh-orders-detail-section {
     padding-bottom: 30px; }

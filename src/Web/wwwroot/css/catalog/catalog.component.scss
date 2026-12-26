@@ -74,7 +74,7 @@
 
     &-send {
         background-color: $color-secondary;
-        color: $color-foreground-brighter;
+        color: $color-brand;
         cursor: pointer;
         font-size: $font-size-m;
         margin-top: -$filter-padding * 3;
@@ -114,7 +114,7 @@
     &-button {
         background-color: $color-secondary;
         border: 0;
-        color: $color-foreground-brighter;
+        color: $color-brand;
         cursor: pointer;
         font-size: $font-size-m;
         height: 3rem;
@@ -145,9 +145,5 @@
         font-size: 28px;
         font-weight: 900;
         text-align: center;
-
-        &::before {
-            content: '$';
-        }
     }
 }

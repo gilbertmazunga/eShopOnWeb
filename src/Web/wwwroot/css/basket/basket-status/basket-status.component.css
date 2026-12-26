@@ -1,4 +1,4 @@
-﻿.esh-basketstatus {
+.esh-basketstatus {
   cursor: pointer;
   display: inline-block;
   float: right;
@@ -11,9 +11,9 @@
     height: 36px;
     margin-top: .5rem; }
   .esh-basketstatus-badge {
-    background-color: #83D01B;
+    background-color: #E5B93F;
     border-radius: 50%;
-    color: #FFFFFF;
+    color: #142D4E;
     display: block;
     height: 1.5rem;
     left: 50%;
@@ -38,5 +38,5 @@
     width: 1.5rem; }
   .esh-basketstatus:hover .esh-basketstatus-badge {
     background-color: transparent;
-    color: #75b918;
+    color: #142D4E;
     transition: all 0.35s; }

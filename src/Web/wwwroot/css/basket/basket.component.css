@@ -1,4 +1,4 @@
-﻿.esh-basket {
+.esh-basket {
   min-height: 80vh; }
   .esh-basket-titles {
     padding-bottom: 1rem;
@@ -24,17 +24,17 @@
         .esh-basket-item--middle {
           line-height: 1rem; } }
     .esh-basket-item--mark {
-      color: #00A69C; }
+      color: #142D4E; }
   .esh-basket-image {
     height: 8rem; }
   .esh-basket-input {
     line-height: 1rem;
     width: 100%; }
   .esh-basket-checkout {
-    background-color: #83D01B;
+    background-color: #E5B93F;
     border: 0;
     border-radius: 0;
-    color: #FFFFFF;
+    color: #142D4E;
     display: inline-block;
     font-size: 1rem;
     font-weight: 400;
@@ -44,7 +44,7 @@
     text-transform: uppercase;
     transition: all 0.35s; }
     .esh-basket-checkout:hover {
-      background-color: #4a760f;
+      background-color: #B38A21;
       transition: all 0.35s; }
     .esh-basket-checkout:visited {
-      color: #FFFFFF; }
+      color: #142D4E; }

@@ -1,4 +1,4 @@
-﻿@import '../variables.scss';
+@import '../_variables.scss';
 
 .esh-orders {
     min-height: 80vh;
@@ -6,7 +6,7 @@
     $header-height: 4rem;
 
     &-header {
-        background-color: #00A69C;
+        background-color: $color-brand;
         height: $header-height;
     }
 
@@ -68,12 +68,12 @@
     }
 
     &-link {
-        color: $color-secondary;
+        color: $color-brand;
         text-decoration: none;
         transition: color $animation-speed-default;
 
         &:hover {
-            color: $color-secondary-dark;
+            color: $color-brand-dark;
             transition: color $animation-speed-default;
         }
     }

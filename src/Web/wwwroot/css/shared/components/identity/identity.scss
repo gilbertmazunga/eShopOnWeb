@@ -49,7 +49,7 @@
         transition: color $animation-speed-default;
 
         &:hover {
-            color: $color-secondary-dark;
+            color: $color-brand;
             transition: color $animation-speed-default;
         }
     }

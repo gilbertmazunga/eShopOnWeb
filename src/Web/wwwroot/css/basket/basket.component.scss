@@ -68,7 +68,7 @@
         background-color: $color-secondary;
         border: 0;
         border-radius: 0;
-        color: $color-foreground-brighter;
+        color: $color-brand;
         display: inline-block;
         font-size: 1rem;
         font-weight: $font-weight-normal;
@@ -84,7 +84,7 @@
         }
 
         &:visited {
-            color: $color-foreground-brighter;
+            color: $color-brand;
         }
     }
 }
